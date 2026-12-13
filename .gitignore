@@ -39,3 +39,14 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local development configuration
+.claude/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local development guidance
+AGENTS.md
